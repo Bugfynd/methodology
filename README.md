@@ -49,4 +49,4 @@ We score every finding with **[CVSS 3.1](https://www.first.org/cvss/v3.1/specifi
 
 ---
 
-✉️ contact@bugfynd.com · 📞 +91-8142075404 · 📍 Gachibowli, Hyderabad, India
+✉️ contact@bugfynd.com · 📞 India +91-81420 75404 · Canada +1-647-558-5080 · 📍 Hyderabad, Telangana · Visakhapatnam, Andhra Pradesh
